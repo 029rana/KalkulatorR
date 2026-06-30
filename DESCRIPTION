@@ -1,0 +1,9 @@
+Package: KalkulatorR
+Title: Simple Calculator Functions
+Version: 0.1.0
+Authors@R: person("Nur Rana Faizah", "Anda", email = "rana260506@gmail.com", role = c("aut", "cre"))
+Description: Basic math functions: add, subtract, multiply.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
